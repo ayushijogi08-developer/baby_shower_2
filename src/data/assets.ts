@@ -9,7 +9,7 @@ export const ASSET = {
   bgHero: `${base}/bg-hero.webp`,
   bgParents: `${base}/bg-parents.webp`,
   bgFamily: `${base}/bg-family.webp`,
-  bgReveal: `${base}/bg-reveal.webp`,
+  bgReveal: `${base}/bg-reveal.png`,
   bgEvents: `${base}/bg-events.webp`,
   bgWishes: `${base}/bg-wishes.webp`,
   bgClosing: `${base}/bg-closing.webp`,

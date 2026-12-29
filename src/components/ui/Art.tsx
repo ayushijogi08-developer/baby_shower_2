@@ -34,7 +34,7 @@ export function Art({
           {src.includes('/bg-') && (
             <source
               media="(min-width: 768px) and (orientation: landscape)"
-              srcSet={src.replace('.webp', '-desktop.webp')}
+              srcSet={src.replace(/\.(webp|png)$/, '-desktop.webp')}
             />
           )}
           <img
